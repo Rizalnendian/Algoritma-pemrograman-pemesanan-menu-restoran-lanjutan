@@ -52,6 +52,4 @@ Dengan tugas ini, mahasiswa/pekerja dapat:
 * Mengelola input/output di console
 * Mengimplementasikan **logika bisnis sederhana** seperti perhitungan total harga dan kembalian
 
-## 📌 Tentang Proyek
 
-Proyek ini dibuat untuk memenuhi tugas perkuliahan dan membantu memahami cara kerja algoritma sederhana dalam pemrograman, khususnya dalam menghitung komponen-komponen gaji karyawan.
