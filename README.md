@@ -31,11 +31,18 @@ Algoritma-pemrograman-pemesanan-menu-restoran-lanjutan/
 ````
 
 
-## 📘 Bahasa Pemrograman
+## 📥 Prasyarat
 
-Program ini ditulis menggunakan:
+Agar dapat menjalankan program ini, pastikan Anda telah:
 
-* **Java**
+- 📦 **Java Development Kit (JDK)** terinstal (disarankan versi 8 ke atas)
+- 🛠 Editor atau IDE seperti:
+  - IntelliJ IDEA
+  - Eclipse
+  - NetBeans
+  - VSCode (dengan extension Java)
+- 📁 Folder kode program yang lengkap
+
 
 ## 🧠 Tujuan Pembelajaran
 
